@@ -28,9 +28,9 @@ function EmailIcon() {
 
 const workingOn = [
   {
-    name: "Dishy",
-    href: "https://dishy.so",
-    description: "An all-in-one platform for recipe creators to make money."
+    name: "Fluma",
+    href: "https://fluma.inc",
+    description: "Where teams plan, create, and track social content."
   }
 ] as const
 
@@ -47,7 +47,7 @@ const socialLinks = [
   },
   {
     label: "Email",
-    href: "mailto:pav@pavsidhu.com",
+    href: "mailto:pav@tuft.so",
     icon: EmailIcon
   }
 ] as const
